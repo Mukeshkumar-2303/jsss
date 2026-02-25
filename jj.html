@@ -1,0 +1,25 @@
+<H1>Guess the Number Game From 1 To 10 </H1>
+<input id= "guess" type="number" placeholder="Enter a number">
+<button onclick="checkNumber()">Check</button>
+<p id="result"></p>
+
+<script>
+var check =document.getElementById("guess");
+var result = document.getElementById("result");
+
+function checkNumber(){
+    var randomNumber = Math.floor(Math.random() * 10) + 1;
+    var guesss = guess.value;
+    if(randomNumber ==guesss){
+        result.textContent = "Congratulations! You guessed the number correctly.";
+    } else {
+        result.textContent = "Sorry! The correct number was " + randomNumber + ".try agian";
+    }
+}
+
+
+
+
+
+
+</script>
